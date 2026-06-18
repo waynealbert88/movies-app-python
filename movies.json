@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "title": "marvel runaways",
+        "producer": "marvel"
+    },
+    {
+        "id": 2,
+        "title": "spiderman",
+        "producer": "marvel"
+    },
+    {
+        "id": 3,
+        "title": "The batman",
+        "producer": "DC"
+    },
+    {
+        "id": 4,
+        "title": "The superman",
+        "producer": "DC"
+    },
+    {
+        "id": 5,
+        "title": "The Avengers",
+        "producer": "marvel"
+    },
+    {
+        "id": 6,
+        "title": "The Hulk",
+        "producer": "marvel"
+    }
+]
